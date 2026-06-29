@@ -1,0 +1,119 @@
+VALIDACIÓN DEL SCRIPT DEL PUNTO 6
+==================================
+
+Carpeta de trabajo:
+C:/Users/03929705/Downloads 
+
+Archivos utilizados:
+   Activo                                                       Archivo
+1     WTI   C:/Users/03929705/Downloads/WTI_Investing_2006_2026.csv.csv
+2 S&P 500 C:/Users/03929705/Downloads/SP500_Investing_2006_2026.csv.csv
+3     Oro  C:/Users/03929705/Downloads/GOLD_Investing_2006_2026.csv.csv
+4 Bitcoin   C:/Users/03929705/Downloads/BTC_Investing_2010_2026.csv.csv
+  Columna_fecha_detectada Columna_precio_detectada Fecha_inicio  Fecha_fin
+1                   Fecha                   Último   2006-03-01 2026-03-31
+2                   Fecha                   Último   2006-03-01 2026-03-31
+3                   Fecha                   Último   2006-03-01 2026-03-31
+4                   Fecha                   Último   2010-07-18 2026-03-31
+  Observaciones Precios_NA Precios_no_positivos_detectados
+1          5140          1                               1
+2          5053          0                               0
+3          5101          0                               0
+4          5736          0                               0
+  Precio_minimo_valido Precio_maximo_valido
+1                10.01               145.29
+2               676.50              6978.60
+3               539.90              5318.40
+4                 0.10            124725.10
+
+Incidencias de precios no positivos:
+  Activo      Fecha Precio
+1    WTI 2020-04-20 -37.63
+
+Resumen de muestras:
+    Muestra                    Activos Fecha_inicio_precios Fecha_fin_precios
+1 Muestra 1          WTI, S&P 500, Oro           2006-03-01        2026-03-31
+2 Muestra 2 WTI, S&P 500, Oro, Bitcoin           2014-01-02        2026-03-31
+  Fechas_en_rango Fechas_comunes_precios Fecha_inicio_retornos
+1            6840                   5052            2006-03-02
+2            4473                   3078            2014-01-03
+  Fecha_fin_retornos Observaciones_retornos
+1         2026-03-31                   5050
+2         2026-03-31                   3076
+  Retornos_bloqueados_por_precio_no_positivo
+1                                          1
+2                                          1
+
+Conteo de subperiodos - Muestra 1:
+                                               Subperiodo
+1    2006-2009 Crisis financiera global y shock petrolero
+2                 2010-2012 Crisis deuda soberana europea
+3 2013-2019 Reordenación energética y expansión pre-COVID
+4                               2020-2021 Crisis COVID-19
+5             2022-2026 Guerra Ucrania, inflación y tipos
+  Observaciones_retornos
+1                    967
+2                    754
+3                   1762
+4                    503
+5                   1064
+
+Conteo de subperiodos - Muestra 2:
+                                      Subperiodo Observaciones_retornos
+1     2014-2016 Bitcoin inicial y caída petróleo                    755
+2          2017-2019 Maduración cripto pre-COVID                    754
+3           2020-2021 COVID-19 y liquidez global                    503
+4 2022-2026 Guerra, inflación, tipos y repricing                   1064
+
+Duplicados en precios_wide:  FALSE 
+Duplicados en precios_m1:  FALSE 
+Duplicados en precios_m2:  FALSE 
+Duplicados en retornos_m1:  FALSE 
+Duplicados en retornos_m2:  FALSE 
+
+Fechas de retorno bloqueadas por precio no positivo - Muestra 1:
+[1] "2020-04-21"
+Fechas de retorno bloqueadas por precio no positivo - Muestra 2:
+[1] "2020-04-21"
+
+Contrastes preliminares:
+                  Muestra  Activo ADF_precios_pvalor     Decision_ADF_precios
+Chi-squared...1 Muestra 1     WTI           0.238816 No rechaza raíz unitaria
+Chi-squared...2 Muestra 1 S&P 500           0.884949 No rechaza raíz unitaria
+Chi-squared...3 Muestra 1     Oro           0.990000 No rechaza raíz unitaria
+Chi-squared...4 Muestra 2     WTI           0.318428 No rechaza raíz unitaria
+Chi-squared...5 Muestra 2 S&P 500           0.517701 No rechaza raíz unitaria
+Chi-squared...6 Muestra 2     Oro           0.990000 No rechaza raíz unitaria
+Chi-squared...7 Muestra 2 Bitcoin           0.451073 No rechaza raíz unitaria
+                ADF_retornos_pvalor Decision_ADF_retornos PP_retornos_pvalor
+Chi-squared...1                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...2                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...3                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...4                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...5                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...6                0.01 Rechaza raíz unitaria               0.01
+Chi-squared...7                0.01 Rechaza raíz unitaria               0.01
+                 Decision_PP_retornos ARCH_LM_pvalor            Decision_ARCH
+Chi-squared...1 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...2 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...3 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...4 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...5 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...6 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+Chi-squared...7 Rechaza raíz unitaria              0 Rechaza ausencia de ARCH
+                                            Diagnostico
+Chi-squared...1 Retornos estacionarios con efectos ARCH
+Chi-squared...2 Retornos estacionarios con efectos ARCH
+Chi-squared...3 Retornos estacionarios con efectos ARCH
+Chi-squared...4 Retornos estacionarios con efectos ARCH
+Chi-squared...5 Retornos estacionarios con efectos ARCH
+Chi-squared...6 Retornos estacionarios con efectos ARCH
+Chi-squared...7 Retornos estacionarios con efectos ARCH
+
+Archivos generados:
+Excel de tablas:  salidas_capituloII/Tablas_punto6_TFM.xlsx 
+CSV precios muestra 1:  salidas_capituloII/precios_muestra1.csv 
+CSV precios muestra 2:  salidas_capituloII/precios_muestra2.csv 
+CSV retornos muestra 1:  salidas_capituloII/retornos_muestra1.csv 
+CSV retornos muestra 2:  salidas_capituloII/retornos_muestra2.csv 
+Carpeta de gráficos:  salidas_capituloII/graficos 

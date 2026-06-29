@@ -1,0 +1,3 @@
+"Muestra","Intento","usar_gjr","Distribucion_DCC","Modelo_media_DCC","Solver_DCC","Ajuste_valido","Convergencia_DCC","LogLik","Num_warnings_intento","Warning_convergencia","Estado","Error","Warnings"
+"Muestra 1",1,TRUE,"mvt","AR(1)","solnp",TRUE,0,-24176.1995629794,0,FALSE,"Convergencia limpia",NA,""
+"Muestra 2",1,TRUE,"mvt","AR(1)","solnp",TRUE,0,-22781.7303292264,0,FALSE,"Convergencia limpia",NA,""
